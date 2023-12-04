@@ -1,31 +1,30 @@
-# FESP01 - BABA 
+# [피그마 시안]
+https://www.figma.com/file/KoO0LvNJQb5zRinKMuZPOL/FESP-Team11_Final-Project?type=design&node-id=0-1&mode=design&t=LL3zJLbKDGJaJj44-0
 
-## [피그마 시안]
+# [ERD]
 
-## [ERD]
-
-## [기술 스택]
-### React
+# [기술 스택]
+## React
 - Vite
 - JavaScript
 
-### CSS
+## CSS
 - styled component
 
-### 라이브러리
+## 라이브러리
 - 타입 체크 : TypeScript
 - 애니메이션 : 리액트 스프링 또는 framer-motion
 - 통신 : TanStack Query
 - 불변성 관리 : immer
 - 상태 관리 : zustand
 
-### 데이터베이스
+## 데이터베이스
 - subabase
 
-### 배포
+## 배포
 - netlify
 
-## [커밋 컨벤션]
+# [커밋 컨벤션]
 - Feat : 새로운 기능을 추가한 경우에 사용되며, 코드베이스에 새로운 기능이나 기능 개선이 도입되었음을 나타냅니다.
 - Fix : 버그를 수정한 경우에 사용되며, 코드베이스에 있는 오류나 결함을 해결했음을 나타냅니다.
 - Design : CSS 등 사용자 UI 디자인 변경
@@ -38,7 +37,7 @@
 - Rename : 파일 혹은 폴더명을 수정하거나 옮기는 작업만인 경우
 - Remove : 파일을 삭제하는 작업만 수행한 경우
 
-## [코딩 컨벤션]
+# [코딩 컨벤션]
 - 폴더명 : 소문자
 - 파일명 : 컴포넌트(PascalCase), 그외(camelCase)
 - 함수명 : camelCase
