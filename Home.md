@@ -2,6 +2,9 @@
 https://www.figma.com/file/KoO0LvNJQb5zRinKMuZPOL/FESP-Team11_Final-Project?type=design&node-id=0-1&mode=design&t=LL3zJLbKDGJaJj44-0
 
 # [ERD]
+https://dbdiagram.io/d/656ea3c256d8064ca062e160
+<img width="805" alt="스크린샷 2023-12-05 오후 2 36 11" src="https://github.com/bomlang/FESP01-BABA/assets/61110237/7b829e63-0f8d-41c6-a19a-3b24697fca97">
+
 
 # [기술 스택]
 ## React
